@@ -1,0 +1,4 @@
+# Generated bundles contain your private memories, settings, and (with
+# --with-history) full conversation transcripts. Never commit them.
+*.tar.gz
+.claude-migrate-meta
