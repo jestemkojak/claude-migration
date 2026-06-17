@@ -16,6 +16,9 @@ if [[ ! -f "$TARBALL" ]]; then
   exit 1
 fi
 
+# Resolve to an absolute path now, before we cd into $HOME below.
+TARBALL="$(cd "$(dirname "$TARBALL")" && pwd)/$(basename "$TARBALL")"
+
 cd "$HOME"
 
 echo "Extracting $TARBALL into $HOME ..."
